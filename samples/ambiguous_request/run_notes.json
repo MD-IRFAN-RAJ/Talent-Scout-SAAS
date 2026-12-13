@@ -1,0 +1,62 @@
+{
+  "clarification_questions": [
+    {
+      "id": "role_specialization",
+      "question": "What specific specialization of \"Engineer\" are you hiring for?",
+      "reason": "A broad single-word title mixes unrelated labor markets and salary bands.",
+      "options": [
+        "Software Engineer",
+        "Mechanical Engineer",
+        "Civil Engineer",
+        "Data Engineer"
+      ]
+    },
+    {
+      "id": "location_scope",
+      "question": "For \"Texas\", should we target a specific city or the entire region?",
+      "reason": "Salaries and employer density vary substantially across metros within a state or country.",
+      "options": [
+        "Austin, TX",
+        "Dallas, TX",
+        "Houston, TX",
+        "Whole state of Texas"
+      ]
+    },
+    {
+      "id": "seniority",
+      "question": "What seniority level are you targeting (e.g., junior, mid, senior)?",
+      "reason": "Compensation bands differ sharply between entry-level and senior roles.",
+      "options": [
+        "Junior",
+        "Mid-level",
+        "Senior",
+        "Lead / Staff"
+      ]
+    }
+  ],
+  "clarification_answers": {
+    "role_specialization": "Software Engineer",
+    "location_scope": "Austin, TX",
+    "seniority": "Senior"
+  },
+  "search_attempts": 1,
+  "batches_processed": 1,
+  "parallel_mode": false,
+  "raw_postings_fetched": 108,
+  "unique_postings_analyzed": 95,
+  "data_source": "mock_fixture",
+  "llm_provider": "deterministic-fallback",
+  "assumptions": [
+    "All salaries normalized to annual USD using hourly=2080 hrs/yr, monthly=12 mo/yr, and static reference FX rates.",
+    "Each canonical skill is counted at most once per unique posting after synonym merging (e.g., Postgres -> PostgreSQL).",
+    "Confidence tags: High (>=25 postings & quality score >=0.72), Medium (>=10 postings & score >=0.45), Low otherwise."
+  ],
+  "limitations": [
+    "MOCK FIXTURE DATA: Generated deterministically for development/offline demonstration; NOT live market intelligence."
+  ],
+  "warnings": [
+    "Using deterministic local mock fixtures (not live Adzuna postings)."
+  ],
+  "errors": [],
+  "generated_at": "2026-12-12T15:42:18.138554+00:00"
+}

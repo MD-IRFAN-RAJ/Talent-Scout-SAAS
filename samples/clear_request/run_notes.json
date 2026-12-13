@@ -1,0 +1,25 @@
+{
+  "clarification_questions": [],
+  "clarification_answers": {},
+  "search_attempts": 1,
+  "batches_processed": 1,
+  "parallel_mode": false,
+  "raw_postings_fetched": 105,
+  "unique_postings_analyzed": 65,
+  "data_source": "mock_fixture",
+  "llm_provider": "deterministic-fallback",
+  "assumptions": [
+    "All salaries normalized to annual INR using hourly=2080 hrs/yr, monthly=12 mo/yr, and static reference FX rates.",
+    "Each canonical skill is counted at most once per unique posting after synonym merging (e.g., Postgres -> PostgreSQL).",
+    "Confidence tags: High (>=25 postings & quality score >=0.72), Medium (>=10 postings & score >=0.45), Low otherwise."
+  ],
+  "limitations": [
+    "MOCK FIXTURE DATA: Generated deterministically for development/offline demonstration; NOT live market intelligence."
+  ],
+  "warnings": [
+    "Using deterministic local mock fixtures (not live Adzuna postings).",
+    "Filtered out 35 low-relevance posting(s)."
+  ],
+  "errors": [],
+  "generated_at": "2026-12-12T15:42:17.752392+00:00"
+}

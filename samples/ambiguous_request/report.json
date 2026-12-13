@@ -1,0 +1,916 @@
+{
+  "analysis_id": "sample-ambiguous",
+  "role": "Software Engineer",
+  "location": "Austin, TX",
+  "summary": "Analysis of 95 unique job postings for Software Engineer in Austin, TX shows 25 listings posted in the past 7 days and 64.2% disclosing pay. Top recurring skills include Cross-functional Collaboration, REST API, Python.",
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "95 active postings with overlapping skill demands mean pay band and ad clarity directly drive apply volume.",
+  "overall_confidence": "High",
+  "demand": {
+    "unique_postings": 95,
+    "raw_postings_fetched": 108,
+    "duplicates_removed": 13,
+    "irrelevant_filtered": 0,
+    "top_employers": [
+      {
+        "company": "Vertex Systems",
+        "posting_count": 9,
+        "share_percentage": 9.5
+      },
+      {
+        "company": "Northstar Analytics",
+        "posting_count": 8,
+        "share_percentage": 8.4
+      },
+      {
+        "company": "Optima Retail",
+        "posting_count": 8,
+        "share_percentage": 8.4
+      },
+      {
+        "company": "Gridline Logistics",
+        "posting_count": 8,
+        "share_percentage": 8.4
+      },
+      {
+        "company": "PulseHealth Tech",
+        "posting_count": 7,
+        "share_percentage": 7.4
+      },
+      {
+        "company": "Kestrel Cloud",
+        "posting_count": 7,
+        "share_percentage": 7.4
+      },
+      {
+        "company": "BlueFin Digital",
+        "posting_count": 6,
+        "share_percentage": 6.3
+      },
+      {
+        "company": "Beacon Energy",
+        "posting_count": 6,
+        "share_percentage": 6.3
+      },
+      {
+        "company": "Crestview Data",
+        "posting_count": 6,
+        "share_percentage": 6.3
+      },
+      {
+        "company": "Horizon Commerce",
+        "posting_count": 6,
+        "share_percentage": 6.3
+      }
+    ],
+    "recency_distribution": [
+      {
+        "label": "0-7 days",
+        "count": 25,
+        "percentage": 26.3
+      },
+      {
+        "label": "8-14 days",
+        "count": 18,
+        "percentage": 18.9
+      },
+      {
+        "label": "15-30 days",
+        "count": 52,
+        "percentage": 54.7
+      }
+    ],
+    "posted_last_7_days": 25,
+    "posted_last_30_days": 95,
+    "remote_share_percentage": 20.0,
+    "evidence_ids": [
+      "jp-22fc97fbad4b",
+      "jp-2975f3935751",
+      "jp-d04fa94eb8b2",
+      "jp-a94996c99d08",
+      "jp-dac4727bdb01",
+      "jp-97e19793875b",
+      "jp-4d2aacb97f2c",
+      "jp-97f31a085d69",
+      "jp-230f40e0d2ec",
+      "jp-183c23d9d5bd"
+    ]
+  },
+  "compensation": {
+    "currency": "USD",
+    "period": "annual",
+    "total_postings": 95,
+    "postings_with_salary": 61,
+    "disclosure_percentage": 64.2,
+    "min_salary": 86400.0,
+    "p25_salary": 112300.0,
+    "median_salary": 130350.0,
+    "p75_salary": 149000.0,
+    "max_salary": 164800.0,
+    "excluded_invalid_count": 0,
+    "notes": [
+      "Computed globally across 61 disclosed annual-normalized observations."
+    ],
+    "observations": [
+      137050.0,
+      137750.0,
+      109250.0,
+      111800.0,
+      153650.0,
+      114900.0,
+      92100.0,
+      91650.0,
+      122400.0,
+      164450.0,
+      153600.0,
+      120600.0,
+      119250.0,
+      123450.0,
+      143450.0,
+      119550.0,
+      130350.0,
+      99550.0,
+      97400.0,
+      156850.0,
+      152250.0,
+      164000.0,
+      163800.0,
+      152950.0,
+      86400.0,
+      140500.0,
+      153750.0,
+      134150.0,
+      141350.0,
+      87400.0,
+      160750.0,
+      154850.0,
+      92600.0,
+      156050.0,
+      119050.0,
+      135350.0,
+      155500.0,
+      129250.0,
+      134050.0,
+      87000.0,
+      147650.0,
+      128350.0,
+      132450.0,
+      109150.0,
+      116050.0,
+      123800.0,
+      96250.0,
+      99600.0,
+      140750.0,
+      140950.0,
+      113000.0,
+      89250.0,
+      159250.0,
+      164800.0,
+      149000.0,
+      146500.0,
+      143250.0,
+      101000.0,
+      120800.0,
+      128850.0,
+      112300.0
+    ],
+    "evidence_ids": [
+      "jp-22fc97fbad4b",
+      "jp-2975f3935751",
+      "jp-d04fa94eb8b2",
+      "jp-a94996c99d08",
+      "jp-dac4727bdb01",
+      "jp-97e19793875b",
+      "jp-4d2aacb97f2c",
+      "jp-97f31a085d69",
+      "jp-230f40e0d2ec",
+      "jp-183c23d9d5bd",
+      "jp-e845b4990bf9",
+      "jp-da7ec6967dfd",
+      "jp-e78584da4fa0",
+      "jp-fcee925a1fda",
+      "jp-0a5a04f06bbd",
+      "jp-8a99399a614f",
+      "jp-ad81c2a3b1a4",
+      "jp-b6a2d12e7df2",
+      "jp-5b89619d72e9",
+      "jp-f5ee57d7f2c7"
+    ]
+  },
+  "skills": {
+    "total_postings_analyzed": 95,
+    "unique_skills_found": 18,
+    "top_skills": [
+      {
+        "name": "Cross-functional Collaboration",
+        "category": "non_technical",
+        "count": 95,
+        "percentage": 100.0,
+        "merged_variants": [
+          "cross-functional"
+        ],
+        "evidence_ids": [
+          "jp-fc5238889e19",
+          "jp-3957f6564c03",
+          "jp-3fee3978eda2",
+          "jp-22fc97fbad4b",
+          "jp-2975f3935751"
+        ]
+      },
+      {
+        "name": "REST API",
+        "category": "technical",
+        "count": 44,
+        "percentage": 46.3,
+        "merged_variants": [
+          "REST API"
+        ],
+        "evidence_ids": [
+          "jp-fc5238889e19",
+          "jp-3fee3978eda2",
+          "jp-a94996c99d08",
+          "jp-dac4727bdb01",
+          "jp-0d7f0cadd1de"
+        ]
+      },
+      {
+        "name": "Python",
+        "category": "technical",
+        "count": 40,
+        "percentage": 42.1,
+        "merged_variants": [
+          "Python"
+        ],
+        "evidence_ids": [
+          "jp-fc5238889e19",
+          "jp-3fee3978eda2",
+          "jp-22fc97fbad4b",
+          "jp-2975f3935751",
+          "jp-d04fa94eb8b2"
+        ]
+      },
+      {
+        "name": "Git",
+        "category": "technical",
+        "count": 39,
+        "percentage": 41.1,
+        "merged_variants": [
+          "Git"
+        ],
+        "evidence_ids": [
+          "jp-3957f6564c03",
+          "jp-d04fa94eb8b2",
+          "jp-f24d4dc83e9c",
+          "jp-dac4727bdb01",
+          "jp-f56e6544f6fb"
+        ]
+      },
+      {
+        "name": "SQL",
+        "category": "technical",
+        "count": 36,
+        "percentage": 37.9,
+        "merged_variants": [
+          "SQL"
+        ],
+        "evidence_ids": [
+          "jp-f24d4dc83e9c",
+          "jp-dac4727bdb01",
+          "jp-0d7f0cadd1de",
+          "jp-f56e6544f6fb",
+          "jp-4d2aacb97f2c"
+        ]
+      },
+      {
+        "name": "Agile",
+        "category": "non_technical",
+        "count": 33,
+        "percentage": 34.7,
+        "merged_variants": [
+          "Agile"
+        ],
+        "evidence_ids": [
+          "jp-3957f6564c03",
+          "jp-22fc97fbad4b",
+          "jp-f24d4dc83e9c",
+          "jp-a94996c99d08",
+          "jp-4d2aacb97f2c"
+        ]
+      },
+      {
+        "name": "JavaScript",
+        "category": "technical",
+        "count": 33,
+        "percentage": 34.7,
+        "merged_variants": [
+          "JavaScript",
+          "js"
+        ],
+        "evidence_ids": [
+          "jp-3957f6564c03",
+          "jp-183c23d9d5bd",
+          "jp-0f5ee3fe28e6",
+          "jp-da7ec6967dfd",
+          "jp-e78584da4fa0"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "category": "technical",
+        "count": 33,
+        "percentage": 34.7,
+        "merged_variants": [
+          "TypeScript"
+        ],
+        "evidence_ids": [
+          "jp-3957f6564c03",
+          "jp-2975f3935751",
+          "jp-11f2abc5aa0c",
+          "jp-97f31a085d69",
+          "jp-230f40e0d2ec"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "category": "technical",
+        "count": 33,
+        "percentage": 34.7,
+        "merged_variants": [
+          "Kubernetes"
+        ],
+        "evidence_ids": [
+          "jp-22fc97fbad4b",
+          "jp-2975f3935751",
+          "jp-a94996c99d08",
+          "jp-dac4727bdb01",
+          "jp-0d7f0cadd1de"
+        ]
+      },
+      {
+        "name": "Docker",
+        "category": "technical",
+        "count": 32,
+        "percentage": 33.7,
+        "merged_variants": [
+          "Docker"
+        ],
+        "evidence_ids": [
+          "jp-2975f3935751",
+          "jp-0d7f0cadd1de",
+          "jp-bc80fb93879c",
+          "jp-f56e6544f6fb",
+          "jp-97f31a085d69"
+        ]
+      },
+      {
+        "name": "Microservices",
+        "category": "technical",
+        "count": 32,
+        "percentage": 33.7,
+        "merged_variants": [
+          "Microservices"
+        ],
+        "evidence_ids": [
+          "jp-d04fa94eb8b2",
+          "jp-f24d4dc83e9c",
+          "jp-f56e6544f6fb",
+          "jp-97e19793875b",
+          "jp-e845b4990bf9"
+        ]
+      },
+      {
+        "name": "System Design",
+        "category": "domain",
+        "count": 31,
+        "percentage": 32.6,
+        "merged_variants": [
+          "System Design"
+        ],
+        "evidence_ids": [
+          "jp-fc5238889e19",
+          "jp-3fee3978eda2",
+          "jp-0d7f0cadd1de",
+          "jp-bc80fb93879c",
+          "jp-11f2abc5aa0c"
+        ]
+      },
+      {
+        "name": "AWS",
+        "category": "technical",
+        "count": 30,
+        "percentage": 31.6,
+        "merged_variants": [
+          "AWS"
+        ],
+        "evidence_ids": [
+          "jp-fc5238889e19",
+          "jp-d04fa94eb8b2",
+          "jp-f24d4dc83e9c",
+          "jp-a94996c99d08",
+          "jp-97e19793875b"
+        ]
+      },
+      {
+        "name": "React",
+        "category": "technical",
+        "count": 29,
+        "percentage": 30.5,
+        "merged_variants": [
+          "React"
+        ],
+        "evidence_ids": [
+          "jp-3fee3978eda2",
+          "jp-a94996c99d08",
+          "jp-f56e6544f6fb",
+          "jp-11f2abc5aa0c",
+          "jp-4d2aacb97f2c"
+        ]
+      },
+      {
+        "name": "Node.js",
+        "category": "technical",
+        "count": 25,
+        "percentage": 26.3,
+        "merged_variants": [
+          "Node.js"
+        ],
+        "evidence_ids": [
+          "jp-3957f6564c03",
+          "jp-0f5ee3fe28e6",
+          "jp-e78584da4fa0",
+          "jp-ad81c2a3b1a4",
+          "jp-ed72bd63643f"
+        ]
+      }
+    ],
+    "technical_skills": [
+      {
+        "name": "REST API",
+        "category": "technical",
+        "count": 44,
+        "percentage": 46.3,
+        "merged_variants": [
+          "REST API"
+        ],
+        "evidence_ids": [
+          "jp-fc5238889e19",
+          "jp-3fee3978eda2",
+          "jp-a94996c99d08",
+          "jp-dac4727bdb01",
+          "jp-0d7f0cadd1de"
+        ]
+      },
+      {
+        "name": "Python",
+        "category": "technical",
+        "count": 40,
+        "percentage": 42.1,
+        "merged_variants": [
+          "Python"
+        ],
+        "evidence_ids": [
+          "jp-fc5238889e19",
+          "jp-3fee3978eda2",
+          "jp-22fc97fbad4b",
+          "jp-2975f3935751",
+          "jp-d04fa94eb8b2"
+        ]
+      },
+      {
+        "name": "Git",
+        "category": "technical",
+        "count": 39,
+        "percentage": 41.1,
+        "merged_variants": [
+          "Git"
+        ],
+        "evidence_ids": [
+          "jp-3957f6564c03",
+          "jp-d04fa94eb8b2",
+          "jp-f24d4dc83e9c",
+          "jp-dac4727bdb01",
+          "jp-f56e6544f6fb"
+        ]
+      },
+      {
+        "name": "SQL",
+        "category": "technical",
+        "count": 36,
+        "percentage": 37.9,
+        "merged_variants": [
+          "SQL"
+        ],
+        "evidence_ids": [
+          "jp-f24d4dc83e9c",
+          "jp-dac4727bdb01",
+          "jp-0d7f0cadd1de",
+          "jp-f56e6544f6fb",
+          "jp-4d2aacb97f2c"
+        ]
+      },
+      {
+        "name": "JavaScript",
+        "category": "technical",
+        "count": 33,
+        "percentage": 34.7,
+        "merged_variants": [
+          "JavaScript",
+          "js"
+        ],
+        "evidence_ids": [
+          "jp-3957f6564c03",
+          "jp-183c23d9d5bd",
+          "jp-0f5ee3fe28e6",
+          "jp-da7ec6967dfd",
+          "jp-e78584da4fa0"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "category": "technical",
+        "count": 33,
+        "percentage": 34.7,
+        "merged_variants": [
+          "TypeScript"
+        ],
+        "evidence_ids": [
+          "jp-3957f6564c03",
+          "jp-2975f3935751",
+          "jp-11f2abc5aa0c",
+          "jp-97f31a085d69",
+          "jp-230f40e0d2ec"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "category": "technical",
+        "count": 33,
+        "percentage": 34.7,
+        "merged_variants": [
+          "Kubernetes"
+        ],
+        "evidence_ids": [
+          "jp-22fc97fbad4b",
+          "jp-2975f3935751",
+          "jp-a94996c99d08",
+          "jp-dac4727bdb01",
+          "jp-0d7f0cadd1de"
+        ]
+      },
+      {
+        "name": "Docker",
+        "category": "technical",
+        "count": 32,
+        "percentage": 33.7,
+        "merged_variants": [
+          "Docker"
+        ],
+        "evidence_ids": [
+          "jp-2975f3935751",
+          "jp-0d7f0cadd1de",
+          "jp-bc80fb93879c",
+          "jp-f56e6544f6fb",
+          "jp-97f31a085d69"
+        ]
+      },
+      {
+        "name": "Microservices",
+        "category": "technical",
+        "count": 32,
+        "percentage": 33.7,
+        "merged_variants": [
+          "Microservices"
+        ],
+        "evidence_ids": [
+          "jp-d04fa94eb8b2",
+          "jp-f24d4dc83e9c",
+          "jp-f56e6544f6fb",
+          "jp-97e19793875b",
+          "jp-e845b4990bf9"
+        ]
+      },
+      {
+        "name": "AWS",
+        "category": "technical",
+        "count": 30,
+        "percentage": 31.6,
+        "merged_variants": [
+          "AWS"
+        ],
+        "evidence_ids": [
+          "jp-fc5238889e19",
+          "jp-d04fa94eb8b2",
+          "jp-f24d4dc83e9c",
+          "jp-a94996c99d08",
+          "jp-97e19793875b"
+        ]
+      },
+      {
+        "name": "React",
+        "category": "technical",
+        "count": 29,
+        "percentage": 30.5,
+        "merged_variants": [
+          "React"
+        ],
+        "evidence_ids": [
+          "jp-3fee3978eda2",
+          "jp-a94996c99d08",
+          "jp-f56e6544f6fb",
+          "jp-11f2abc5aa0c",
+          "jp-4d2aacb97f2c"
+        ]
+      },
+      {
+        "name": "Node.js",
+        "category": "technical",
+        "count": 25,
+        "percentage": 26.3,
+        "merged_variants": [
+          "Node.js"
+        ],
+        "evidence_ids": [
+          "jp-3957f6564c03",
+          "jp-0f5ee3fe28e6",
+          "jp-e78584da4fa0",
+          "jp-ad81c2a3b1a4",
+          "jp-ed72bd63643f"
+        ]
+      }
+    ],
+    "non_technical_skills": [
+      {
+        "name": "Cross-functional Collaboration",
+        "category": "non_technical",
+        "count": 95,
+        "percentage": 100.0,
+        "merged_variants": [
+          "cross-functional"
+        ],
+        "evidence_ids": [
+          "jp-fc5238889e19",
+          "jp-3957f6564c03",
+          "jp-3fee3978eda2",
+          "jp-22fc97fbad4b",
+          "jp-2975f3935751"
+        ]
+      },
+      {
+        "name": "Agile",
+        "category": "non_technical",
+        "count": 33,
+        "percentage": 34.7,
+        "merged_variants": [
+          "Agile"
+        ],
+        "evidence_ids": [
+          "jp-3957f6564c03",
+          "jp-22fc97fbad4b",
+          "jp-f24d4dc83e9c",
+          "jp-a94996c99d08",
+          "jp-4d2aacb97f2c"
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "sample_size_score": 1.0,
+    "salary_disclosure_score": 1.0,
+    "recency_score": 1.0,
+    "url_coverage_score": 1.0,
+    "overall_score": 1.0,
+    "overall_confidence": "High",
+    "rationale": "Strong evidence across 95 unique postings with 64.2% salary disclosure.",
+    "flags": []
+  },
+  "insights": [
+    {
+      "category": "demand",
+      "title": "Active Hiring Volume & Freshness",
+      "finding": "Identified 95 unique relevant postings for Software Engineer in Austin, TX, with 25 posted in the last 7 days and 20.0% mentioning remote flexibility.",
+      "confidence": "High",
+      "supporting_postings_count": 95,
+      "evidence_ids": [
+        "jp-22fc97fbad4b",
+        "jp-2975f3935751",
+        "jp-d04fa94eb8b2",
+        "jp-a94996c99d08"
+      ]
+    },
+    {
+      "category": "compensation",
+      "title": "Disclosed Compensation Range",
+      "finding": "Across 61 postings disclosing pay (64.2%), the median annual salary is $130,350 (middle 50%: $112,300 \u2013 $149,000).",
+      "confidence": "High",
+      "supporting_postings_count": 61,
+      "evidence_ids": [
+        "jp-22fc97fbad4b",
+        "jp-2975f3935751",
+        "jp-d04fa94eb8b2",
+        "jp-a94996c99d08"
+      ]
+    },
+    {
+      "category": "skills",
+      "title": "Most Requested Core Skills",
+      "finding": "Employers most frequently request Cross-functional Collaboration (100%), REST API (46%), Python (42%). Each skill is counted at most once per posting.",
+      "confidence": "High",
+      "supporting_postings_count": 95,
+      "evidence_ids": [
+        "jp-fc5238889e19",
+        "jp-3957f6564c03",
+        "jp-3fee3978eda2",
+        "jp-22fc97fbad4b"
+      ]
+    },
+    {
+      "category": "employers",
+      "title": "Top Hiring Employers",
+      "finding": "Leading recruiters in this sample include Vertex Systems (9), Northstar Analytics (8), Optima Retail (8).",
+      "confidence": "High",
+      "supporting_postings_count": 95,
+      "evidence_ids": [
+        "jp-22fc97fbad4b",
+        "jp-2975f3935751",
+        "jp-d04fa94eb8b2"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "salary_band_recommendation": "$112,300 \u2013 $149,000 annually (median $130,350)",
+    "lead_skills": [
+      "Cross-functional Collaboration",
+      "REST API",
+      "Python",
+      "Git",
+      "SQL",
+      "Agile"
+    ],
+    "sourcing_notes": [
+      "Lead the job description with the top 3-5 required skills to improve candidate relevance.",
+      "Match or beat the market median to stay competitive with active employers.",
+      "Refresh campaign copy weekly and monitor publisher-level CPA."
+    ]
+  },
+  "evidence": [
+    {
+      "posting_id": "jp-22fc97fbad4b",
+      "source_id": "fx-a98d02bd6e25",
+      "title": "Software Engineer II",
+      "company": "Beacon Energy",
+      "url": "https://example.com/mock-jobs/fx-a98d02bd6e25",
+      "salary_display": "$129,200 - $144,900/yr"
+    },
+    {
+      "posting_id": "jp-2975f3935751",
+      "source_id": "fx-f8ce02844be4",
+      "title": "Senior Software Engineer - Remote",
+      "company": "Crestview Data",
+      "url": "https://example.com/mock-jobs/fx-f8ce02844be4",
+      "salary_display": "$127,300 - $148,200/yr"
+    },
+    {
+      "posting_id": "jp-d04fa94eb8b2",
+      "source_id": "fx-a59173a8aa7c",
+      "title": "Software Engineer - Remote",
+      "company": "Horizon Commerce",
+      "url": "https://example.com/mock-jobs/fx-a59173a8aa7c",
+      "salary_display": "$100,800 - $117,700/yr"
+    },
+    {
+      "posting_id": "jp-a94996c99d08",
+      "source_id": "fx-7186860553eb",
+      "title": "Software Engineer - Remote",
+      "company": "Vertex Systems",
+      "url": "https://example.com/mock-jobs/fx-7186860553eb",
+      "salary_display": "$101,300 - $122,300/yr"
+    },
+    {
+      "posting_id": "jp-dac4727bdb01",
+      "source_id": "fx-d09ad61ec562",
+      "title": "Junior Software Engineer - Remote",
+      "company": "Aperture Robotics",
+      "url": "https://example.com/mock-jobs/fx-d09ad61ec562",
+      "salary_display": "$142,300 - $165,000/yr"
+    },
+    {
+      "posting_id": "jp-97e19793875b",
+      "source_id": "fx-c237671fc8c3",
+      "title": "Senior Software Engineer",
+      "company": "Bridgeway Health",
+      "url": "https://example.com/mock-jobs/fx-c237671fc8c3",
+      "salary_display": "$103,200 - $126,600/yr"
+    },
+    {
+      "posting_id": "jp-4d2aacb97f2c",
+      "source_id": "fx-d135d71ad837",
+      "title": "Senior Software Engineer",
+      "company": "PulseHealth Tech",
+      "url": "https://example.com/mock-jobs/fx-d135d71ad837",
+      "salary_display": "$85,300 - $98,900/yr"
+    },
+    {
+      "posting_id": "jp-97f31a085d69",
+      "source_id": "fx-9fc2587e9cdf",
+      "title": "Associate Software Engineer",
+      "company": "Summit AI Labs",
+      "url": "https://example.com/mock-jobs/fx-9fc2587e9cdf",
+      "salary_display": "$85,800 - $97,500/yr"
+    },
+    {
+      "posting_id": "jp-230f40e0d2ec",
+      "source_id": "fx-d7378284b9a3",
+      "title": "Software Engineer - Remote",
+      "company": "Kestrel Cloud",
+      "url": "https://example.com/mock-jobs/fx-d7378284b9a3",
+      "salary_display": "$109,000 - $135,800/yr"
+    },
+    {
+      "posting_id": "jp-183c23d9d5bd",
+      "source_id": "fx-b45eed52f307",
+      "title": "Software Engineer",
+      "company": "Northstar Analytics",
+      "url": "https://example.com/mock-jobs/fx-b45eed52f307",
+      "salary_display": "$155,600 - $173,300/yr"
+    },
+    {
+      "posting_id": "jp-e845b4990bf9",
+      "source_id": "fx-ec705d5de478",
+      "title": "Associate Software Engineer",
+      "company": "Crestview Data",
+      "url": "https://example.com/mock-jobs/fx-ec705d5de478",
+      "salary_display": "$141,300 - $165,900/yr"
+    },
+    {
+      "posting_id": "jp-da7ec6967dfd",
+      "source_id": "fx-1b30cdb48446",
+      "title": "Software Engineer (Hybrid)",
+      "company": "Bridgeway Health",
+      "url": "https://example.com/mock-jobs/fx-1b30cdb48446",
+      "salary_display": "$109,400 - $131,800/yr"
+    }
+  ],
+  "run_notes": {
+    "clarification_questions": [
+      {
+        "id": "role_specialization",
+        "question": "What specific specialization of \"Engineer\" are you hiring for?",
+        "reason": "A broad single-word title mixes unrelated labor markets and salary bands.",
+        "options": [
+          "Software Engineer",
+          "Mechanical Engineer",
+          "Civil Engineer",
+          "Data Engineer"
+        ]
+      },
+      {
+        "id": "location_scope",
+        "question": "For \"Texas\", should we target a specific city or the entire region?",
+        "reason": "Salaries and employer density vary substantially across metros within a state or country.",
+        "options": [
+          "Austin, TX",
+          "Dallas, TX",
+          "Houston, TX",
+          "Whole state of Texas"
+        ]
+      },
+      {
+        "id": "seniority",
+        "question": "What seniority level are you targeting (e.g., junior, mid, senior)?",
+        "reason": "Compensation bands differ sharply between entry-level and senior roles.",
+        "options": [
+          "Junior",
+          "Mid-level",
+          "Senior",
+          "Lead / Staff"
+        ]
+      }
+    ],
+    "clarification_answers": {
+      "role_specialization": "Software Engineer",
+      "location_scope": "Austin, TX",
+      "seniority": "Senior"
+    },
+    "search_attempts": 1,
+    "batches_processed": 1,
+    "parallel_mode": false,
+    "raw_postings_fetched": 108,
+    "unique_postings_analyzed": 95,
+    "data_source": "mock_fixture",
+    "llm_provider": "deterministic-fallback",
+    "assumptions": [
+      "All salaries normalized to annual USD using hourly=2080 hrs/yr, monthly=12 mo/yr, and static reference FX rates.",
+      "Each canonical skill is counted at most once per unique posting after synonym merging (e.g., Postgres -> PostgreSQL).",
+      "Confidence tags: High (>=25 postings & quality score >=0.72), Medium (>=10 postings & score >=0.45), Low otherwise."
+    ],
+    "limitations": [
+      "MOCK FIXTURE DATA: Generated deterministically for development/offline demonstration; NOT live market intelligence."
+    ],
+    "warnings": [
+      "Using deterministic local mock fixtures (not live Adzuna postings)."
+    ],
+    "errors": [],
+    "generated_at": "2026-12-12T15:42:18.138554+00:00"
+  }
+}

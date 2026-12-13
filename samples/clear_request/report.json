@@ -1,0 +1,882 @@
+{
+  "analysis_id": "sample-clear",
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "Analysis of 65 unique job postings for Data Analyst in Bangalore shows 16 listings posted in the past 7 days and 70.8% disclosing pay. Top recurring skills include Cross-functional Collaboration, Communication, Python.",
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "65 active postings with overlapping skill demands mean pay band and ad clarity directly drive apply volume.",
+  "overall_confidence": "High",
+  "demand": {
+    "unique_postings": 65,
+    "raw_postings_fetched": 105,
+    "duplicates_removed": 5,
+    "irrelevant_filtered": 35,
+    "top_employers": [
+      {
+        "company": "Kestrel Cloud",
+        "posting_count": 7,
+        "share_percentage": 10.8
+      },
+      {
+        "company": "Harborview SaaS",
+        "posting_count": 6,
+        "share_percentage": 9.2
+      },
+      {
+        "company": "Vertex Systems",
+        "posting_count": 6,
+        "share_percentage": 9.2
+      },
+      {
+        "company": "Aperture Robotics",
+        "posting_count": 5,
+        "share_percentage": 7.7
+      },
+      {
+        "company": "Horizon Commerce",
+        "posting_count": 5,
+        "share_percentage": 7.7
+      },
+      {
+        "company": "Summit AI Labs",
+        "posting_count": 5,
+        "share_percentage": 7.7
+      },
+      {
+        "company": "Cobalt Security",
+        "posting_count": 4,
+        "share_percentage": 6.2
+      },
+      {
+        "company": "Beacon Energy",
+        "posting_count": 4,
+        "share_percentage": 6.2
+      },
+      {
+        "company": "Crestview Data",
+        "posting_count": 4,
+        "share_percentage": 6.2
+      },
+      {
+        "company": "Gridline Logistics",
+        "posting_count": 4,
+        "share_percentage": 6.2
+      }
+    ],
+    "recency_distribution": [
+      {
+        "label": "0-7 days",
+        "count": 16,
+        "percentage": 24.6
+      },
+      {
+        "label": "8-14 days",
+        "count": 16,
+        "percentage": 24.6
+      },
+      {
+        "label": "15-30 days",
+        "count": 33,
+        "percentage": 50.8
+      }
+    ],
+    "posted_last_7_days": 16,
+    "posted_last_30_days": 65,
+    "remote_share_percentage": 16.9,
+    "evidence_ids": [
+      "jp-0601b6007879",
+      "jp-f89ccaefcf20",
+      "jp-b25cf1def50f",
+      "jp-63249d321ede",
+      "jp-9df8a2232b3e",
+      "jp-ca4ec6245ff5",
+      "jp-206e5fa78968",
+      "jp-c69cbeaad921",
+      "jp-4bc30c45c2d7",
+      "jp-8cb2a519da01"
+    ]
+  },
+  "compensation": {
+    "currency": "INR",
+    "period": "annual",
+    "total_postings": 65,
+    "postings_with_salary": 46,
+    "disclosure_percentage": 70.8,
+    "min_salary": 1154350.0,
+    "p25_salary": 1441487.5,
+    "median_salary": 1753250.0,
+    "p75_salary": 9331950.0,
+    "max_salary": 12376200.0,
+    "excluded_invalid_count": 0,
+    "notes": [
+      "Computed globally across 46 disclosed annual-normalized observations."
+    ],
+    "observations": [
+      10881000.0,
+      1547400.0,
+      1433950.0,
+      1844300.0,
+      1465450.0,
+      1595950.0,
+      1742500.0,
+      1890300.0,
+      1777900.0,
+      1300700.0,
+      1225900.0,
+      1230800.0,
+      1637400.0,
+      1422050.0,
+      10620000.0,
+      9543600.0,
+      1187100.0,
+      9669600.0,
+      1836700.0,
+      9031200.0,
+      1256950.0,
+      1388900.0,
+      8574000.0,
+      1422400.0,
+      1154350.0,
+      1349450.0,
+      10853400.0,
+      1636300.0,
+      9756600.0,
+      1898200.0,
+      9340200.0,
+      1464100.0,
+      11561400.0,
+      1591500.0,
+      12376200.0,
+      9821400.0,
+      1482600.0,
+      1589550.0,
+      1623650.0,
+      1832700.0,
+      10226400.0,
+      1764000.0,
+      1200150.0,
+      9307200.0,
+      10227600.0,
+      9163800.0
+    ],
+    "evidence_ids": [
+      "jp-0601b6007879",
+      "jp-f89ccaefcf20",
+      "jp-b25cf1def50f",
+      "jp-63249d321ede",
+      "jp-9df8a2232b3e",
+      "jp-ca4ec6245ff5",
+      "jp-206e5fa78968",
+      "jp-c69cbeaad921",
+      "jp-4bc30c45c2d7",
+      "jp-8cb2a519da01",
+      "jp-7be005878f4d",
+      "jp-ffbcd613295d",
+      "jp-2fb50154ce8b",
+      "jp-5f5a2dd75004",
+      "jp-3f16f685d9b4",
+      "jp-fadf833d708d",
+      "jp-6bd315a97c59",
+      "jp-0d27e8d7bb4e",
+      "jp-fcfc0f677bb6",
+      "jp-4d82ceff6821"
+    ]
+  },
+  "skills": {
+    "total_postings_analyzed": 65,
+    "unique_skills_found": 18,
+    "top_skills": [
+      {
+        "name": "Cross-functional Collaboration",
+        "category": "non_technical",
+        "count": 65,
+        "percentage": 100.0,
+        "merged_variants": [
+          "cross-functional"
+        ],
+        "evidence_ids": [
+          "jp-8bc787a8d6b3",
+          "jp-d780cfbc4149",
+          "jp-0601b6007879",
+          "jp-960977aecdfa",
+          "jp-f89ccaefcf20"
+        ]
+      },
+      {
+        "name": "Communication",
+        "category": "non_technical",
+        "count": 30,
+        "percentage": 46.2,
+        "merged_variants": [
+          "Communication"
+        ],
+        "evidence_ids": [
+          "jp-0601b6007879",
+          "jp-b25cf1def50f",
+          "jp-63249d321ede",
+          "jp-9df8a2232b3e",
+          "jp-206e5fa78968"
+        ]
+      },
+      {
+        "name": "Python",
+        "category": "technical",
+        "count": 27,
+        "percentage": 41.5,
+        "merged_variants": [
+          "Python"
+        ],
+        "evidence_ids": [
+          "jp-8bc787a8d6b3",
+          "jp-f89ccaefcf20",
+          "jp-b25cf1def50f",
+          "jp-ca4ec6245ff5",
+          "jp-206e5fa78968"
+        ]
+      },
+      {
+        "name": "Snowflake",
+        "category": "technical",
+        "count": 24,
+        "percentage": 36.9,
+        "merged_variants": [
+          "Snowflake"
+        ],
+        "evidence_ids": [
+          "jp-8bc787a8d6b3",
+          "jp-d780cfbc4149",
+          "jp-206e5fa78968",
+          "jp-0bb21b9bc5ae",
+          "jp-c69cbeaad921"
+        ]
+      },
+      {
+        "name": "ETL",
+        "category": "technical",
+        "count": 24,
+        "percentage": 36.9,
+        "merged_variants": [
+          "ETL"
+        ],
+        "evidence_ids": [
+          "jp-0601b6007879",
+          "jp-960977aecdfa",
+          "jp-f89ccaefcf20",
+          "jp-ca4ec6245ff5",
+          "jp-206e5fa78968"
+        ]
+      },
+      {
+        "name": "Tableau",
+        "category": "technical",
+        "count": 23,
+        "percentage": 35.4,
+        "merged_variants": [
+          "Tableau"
+        ],
+        "evidence_ids": [
+          "jp-8bc787a8d6b3",
+          "jp-0601b6007879",
+          "jp-9df8a2232b3e",
+          "jp-206e5fa78968",
+          "jp-4bc30c45c2d7"
+        ]
+      },
+      {
+        "name": "Stakeholder Management",
+        "category": "non_technical",
+        "count": 22,
+        "percentage": 33.8,
+        "merged_variants": [
+          "Stakeholder Management"
+        ],
+        "evidence_ids": [
+          "jp-8bc787a8d6b3",
+          "jp-d780cfbc4149",
+          "jp-9df8a2232b3e",
+          "jp-0bb21b9bc5ae",
+          "jp-fde17168bfaf"
+        ]
+      },
+      {
+        "name": "SQL",
+        "category": "technical",
+        "count": 22,
+        "percentage": 33.8,
+        "merged_variants": [
+          "SQL"
+        ],
+        "evidence_ids": [
+          "jp-d780cfbc4149",
+          "jp-b25cf1def50f",
+          "jp-63249d321ede",
+          "jp-206e5fa78968",
+          "jp-2f8488f15a2d"
+        ]
+      },
+      {
+        "name": "Excel",
+        "category": "technical",
+        "count": 21,
+        "percentage": 32.3,
+        "merged_variants": [
+          "Excel"
+        ],
+        "evidence_ids": [
+          "jp-8bc787a8d6b3",
+          "jp-f89ccaefcf20",
+          "jp-b25cf1def50f",
+          "jp-0bb21b9bc5ae",
+          "jp-2f8488f15a2d"
+        ]
+      },
+      {
+        "name": "Looker",
+        "category": "technical",
+        "count": 21,
+        "percentage": 32.3,
+        "merged_variants": [
+          "Looker"
+        ],
+        "evidence_ids": [
+          "jp-d780cfbc4149",
+          "jp-f89ccaefcf20",
+          "jp-b25cf1def50f",
+          "jp-9df8a2232b3e",
+          "jp-c69cbeaad921"
+        ]
+      },
+      {
+        "name": "A/B Testing",
+        "category": "domain",
+        "count": 20,
+        "percentage": 30.8,
+        "merged_variants": [
+          "A/B Testing"
+        ],
+        "evidence_ids": [
+          "jp-d780cfbc4149",
+          "jp-0601b6007879",
+          "jp-9df8a2232b3e",
+          "jp-191a76958266",
+          "jp-4bc30c45c2d7"
+        ]
+      },
+      {
+        "name": "Power BI",
+        "category": "technical",
+        "count": 20,
+        "percentage": 30.8,
+        "merged_variants": [
+          "Power BI",
+          "PowerBI"
+        ],
+        "evidence_ids": [
+          "jp-d780cfbc4149",
+          "jp-960977aecdfa",
+          "jp-f89ccaefcf20",
+          "jp-63249d321ede",
+          "jp-9df8a2232b3e"
+        ]
+      },
+      {
+        "name": "BigQuery",
+        "category": "technical",
+        "count": 20,
+        "percentage": 30.8,
+        "merged_variants": [
+          "BigQuery"
+        ],
+        "evidence_ids": [
+          "jp-0601b6007879",
+          "jp-b25cf1def50f",
+          "jp-ca4ec6245ff5",
+          "jp-c69cbeaad921",
+          "jp-191a76958266"
+        ]
+      },
+      {
+        "name": "PostgreSQL",
+        "category": "technical",
+        "count": 20,
+        "percentage": 30.8,
+        "merged_variants": [
+          "PostgreSQL",
+          "Postgres"
+        ],
+        "evidence_ids": [
+          "jp-4b285e8128e7",
+          "jp-8cb2a519da01",
+          "jp-2f09f9bc2e4b",
+          "jp-61e65c2ec908",
+          "jp-6bd315a97c59"
+        ]
+      },
+      {
+        "name": "NumPy",
+        "category": "technical",
+        "count": 19,
+        "percentage": 29.2,
+        "merged_variants": [
+          "NumPy"
+        ],
+        "evidence_ids": [
+          "jp-0601b6007879",
+          "jp-960977aecdfa",
+          "jp-ca4ec6245ff5",
+          "jp-206e5fa78968",
+          "jp-5f5a2dd75004"
+        ]
+      }
+    ],
+    "technical_skills": [
+      {
+        "name": "Python",
+        "category": "technical",
+        "count": 27,
+        "percentage": 41.5,
+        "merged_variants": [
+          "Python"
+        ],
+        "evidence_ids": [
+          "jp-8bc787a8d6b3",
+          "jp-f89ccaefcf20",
+          "jp-b25cf1def50f",
+          "jp-ca4ec6245ff5",
+          "jp-206e5fa78968"
+        ]
+      },
+      {
+        "name": "Snowflake",
+        "category": "technical",
+        "count": 24,
+        "percentage": 36.9,
+        "merged_variants": [
+          "Snowflake"
+        ],
+        "evidence_ids": [
+          "jp-8bc787a8d6b3",
+          "jp-d780cfbc4149",
+          "jp-206e5fa78968",
+          "jp-0bb21b9bc5ae",
+          "jp-c69cbeaad921"
+        ]
+      },
+      {
+        "name": "ETL",
+        "category": "technical",
+        "count": 24,
+        "percentage": 36.9,
+        "merged_variants": [
+          "ETL"
+        ],
+        "evidence_ids": [
+          "jp-0601b6007879",
+          "jp-960977aecdfa",
+          "jp-f89ccaefcf20",
+          "jp-ca4ec6245ff5",
+          "jp-206e5fa78968"
+        ]
+      },
+      {
+        "name": "Tableau",
+        "category": "technical",
+        "count": 23,
+        "percentage": 35.4,
+        "merged_variants": [
+          "Tableau"
+        ],
+        "evidence_ids": [
+          "jp-8bc787a8d6b3",
+          "jp-0601b6007879",
+          "jp-9df8a2232b3e",
+          "jp-206e5fa78968",
+          "jp-4bc30c45c2d7"
+        ]
+      },
+      {
+        "name": "SQL",
+        "category": "technical",
+        "count": 22,
+        "percentage": 33.8,
+        "merged_variants": [
+          "SQL"
+        ],
+        "evidence_ids": [
+          "jp-d780cfbc4149",
+          "jp-b25cf1def50f",
+          "jp-63249d321ede",
+          "jp-206e5fa78968",
+          "jp-2f8488f15a2d"
+        ]
+      },
+      {
+        "name": "Excel",
+        "category": "technical",
+        "count": 21,
+        "percentage": 32.3,
+        "merged_variants": [
+          "Excel"
+        ],
+        "evidence_ids": [
+          "jp-8bc787a8d6b3",
+          "jp-f89ccaefcf20",
+          "jp-b25cf1def50f",
+          "jp-0bb21b9bc5ae",
+          "jp-2f8488f15a2d"
+        ]
+      },
+      {
+        "name": "Looker",
+        "category": "technical",
+        "count": 21,
+        "percentage": 32.3,
+        "merged_variants": [
+          "Looker"
+        ],
+        "evidence_ids": [
+          "jp-d780cfbc4149",
+          "jp-f89ccaefcf20",
+          "jp-b25cf1def50f",
+          "jp-9df8a2232b3e",
+          "jp-c69cbeaad921"
+        ]
+      },
+      {
+        "name": "Power BI",
+        "category": "technical",
+        "count": 20,
+        "percentage": 30.8,
+        "merged_variants": [
+          "Power BI",
+          "PowerBI"
+        ],
+        "evidence_ids": [
+          "jp-d780cfbc4149",
+          "jp-960977aecdfa",
+          "jp-f89ccaefcf20",
+          "jp-63249d321ede",
+          "jp-9df8a2232b3e"
+        ]
+      },
+      {
+        "name": "BigQuery",
+        "category": "technical",
+        "count": 20,
+        "percentage": 30.8,
+        "merged_variants": [
+          "BigQuery"
+        ],
+        "evidence_ids": [
+          "jp-0601b6007879",
+          "jp-b25cf1def50f",
+          "jp-ca4ec6245ff5",
+          "jp-c69cbeaad921",
+          "jp-191a76958266"
+        ]
+      },
+      {
+        "name": "PostgreSQL",
+        "category": "technical",
+        "count": 20,
+        "percentage": 30.8,
+        "merged_variants": [
+          "PostgreSQL",
+          "Postgres"
+        ],
+        "evidence_ids": [
+          "jp-4b285e8128e7",
+          "jp-8cb2a519da01",
+          "jp-2f09f9bc2e4b",
+          "jp-61e65c2ec908",
+          "jp-6bd315a97c59"
+        ]
+      },
+      {
+        "name": "NumPy",
+        "category": "technical",
+        "count": 19,
+        "percentage": 29.2,
+        "merged_variants": [
+          "NumPy"
+        ],
+        "evidence_ids": [
+          "jp-0601b6007879",
+          "jp-960977aecdfa",
+          "jp-ca4ec6245ff5",
+          "jp-206e5fa78968",
+          "jp-5f5a2dd75004"
+        ]
+      },
+      {
+        "name": "Pandas",
+        "category": "technical",
+        "count": 17,
+        "percentage": 26.2,
+        "merged_variants": [
+          "Pandas"
+        ],
+        "evidence_ids": [
+          "jp-63249d321ede",
+          "jp-9df8a2232b3e",
+          "jp-c69cbeaad921",
+          "jp-4b285e8128e7",
+          "jp-7be005878f4d"
+        ]
+      }
+    ],
+    "non_technical_skills": [
+      {
+        "name": "Cross-functional Collaboration",
+        "category": "non_technical",
+        "count": 65,
+        "percentage": 100.0,
+        "merged_variants": [
+          "cross-functional"
+        ],
+        "evidence_ids": [
+          "jp-8bc787a8d6b3",
+          "jp-d780cfbc4149",
+          "jp-0601b6007879",
+          "jp-960977aecdfa",
+          "jp-f89ccaefcf20"
+        ]
+      },
+      {
+        "name": "Communication",
+        "category": "non_technical",
+        "count": 30,
+        "percentage": 46.2,
+        "merged_variants": [
+          "Communication"
+        ],
+        "evidence_ids": [
+          "jp-0601b6007879",
+          "jp-b25cf1def50f",
+          "jp-63249d321ede",
+          "jp-9df8a2232b3e",
+          "jp-206e5fa78968"
+        ]
+      },
+      {
+        "name": "Stakeholder Management",
+        "category": "non_technical",
+        "count": 22,
+        "percentage": 33.8,
+        "merged_variants": [
+          "Stakeholder Management"
+        ],
+        "evidence_ids": [
+          "jp-8bc787a8d6b3",
+          "jp-d780cfbc4149",
+          "jp-9df8a2232b3e",
+          "jp-0bb21b9bc5ae",
+          "jp-fde17168bfaf"
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "sample_size_score": 1.0,
+    "salary_disclosure_score": 1.0,
+    "recency_score": 1.0,
+    "url_coverage_score": 1.0,
+    "overall_score": 1.0,
+    "overall_confidence": "High",
+    "rationale": "Strong evidence across 65 unique postings with 70.8% salary disclosure.",
+    "flags": []
+  },
+  "insights": [
+    {
+      "category": "demand",
+      "title": "Active Hiring Volume & Freshness",
+      "finding": "Identified 65 unique relevant postings for Data Analyst in Bangalore, with 16 posted in the last 7 days and 16.9% mentioning remote flexibility.",
+      "confidence": "High",
+      "supporting_postings_count": 65,
+      "evidence_ids": [
+        "jp-0601b6007879",
+        "jp-f89ccaefcf20",
+        "jp-b25cf1def50f",
+        "jp-63249d321ede"
+      ]
+    },
+    {
+      "category": "compensation",
+      "title": "Disclosed Compensation Range",
+      "finding": "Across 46 postings disclosing pay (70.8%), the median annual salary is \u20b91,753,250 (middle 50%: \u20b91,441,488 \u2013 \u20b99,331,950).",
+      "confidence": "High",
+      "supporting_postings_count": 46,
+      "evidence_ids": [
+        "jp-0601b6007879",
+        "jp-f89ccaefcf20",
+        "jp-b25cf1def50f",
+        "jp-63249d321ede"
+      ]
+    },
+    {
+      "category": "skills",
+      "title": "Most Requested Core Skills",
+      "finding": "Employers most frequently request Cross-functional Collaboration (100%), Communication (46%), Python (42%). Each skill is counted at most once per posting.",
+      "confidence": "High",
+      "supporting_postings_count": 65,
+      "evidence_ids": [
+        "jp-8bc787a8d6b3",
+        "jp-d780cfbc4149",
+        "jp-0601b6007879",
+        "jp-960977aecdfa"
+      ]
+    },
+    {
+      "category": "employers",
+      "title": "Top Hiring Employers",
+      "finding": "Leading recruiters in this sample include Kestrel Cloud (7), Harborview SaaS (6), Vertex Systems (6).",
+      "confidence": "High",
+      "supporting_postings_count": 65,
+      "evidence_ids": [
+        "jp-0601b6007879",
+        "jp-f89ccaefcf20",
+        "jp-b25cf1def50f"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "salary_band_recommendation": "\u20b91,441,488 \u2013 \u20b99,331,950 annually (median \u20b91,753,250)",
+    "lead_skills": [
+      "Cross-functional Collaboration",
+      "Communication",
+      "Python",
+      "Snowflake",
+      "ETL",
+      "Tableau"
+    ],
+    "sourcing_notes": [
+      "Lead the job description with the top 3-5 required skills to improve candidate relevance.",
+      "Match or beat the market median to stay competitive with active employers.",
+      "Refresh campaign copy weekly and monitor publisher-level CPA."
+    ]
+  },
+  "evidence": [
+    {
+      "posting_id": "jp-0601b6007879",
+      "source_id": "fx-62ff313c91a1",
+      "title": "Junior Data Analyst (Hybrid)",
+      "company": "Harborview SaaS",
+      "url": "https://example.com/mock-jobs/fx-62ff313c91a1",
+      "salary_display": "\u20b99,951,600 - \u20b911,810,400/yr"
+    },
+    {
+      "posting_id": "jp-f89ccaefcf20",
+      "source_id": "fx-18a57180b826",
+      "title": "Lead Data Analyst - Remote",
+      "company": "Aperture Robotics",
+      "url": "https://example.com/mock-jobs/fx-18a57180b826",
+      "salary_display": "\u20b91,453,900 - \u20b91,640,900/yr"
+    },
+    {
+      "posting_id": "jp-b25cf1def50f",
+      "source_id": "fx-06ab5ebc0aae",
+      "title": "Senior Data Analyst",
+      "company": "Kestrel Cloud",
+      "url": "https://example.com/mock-jobs/fx-06ab5ebc0aae",
+      "salary_display": "\u20b91,335,500 - \u20b91,532,400/yr"
+    },
+    {
+      "posting_id": "jp-63249d321ede",
+      "source_id": "fx-498c328f735c",
+      "title": "Senior Data Analyst",
+      "company": "Meridian FinTech",
+      "url": "https://example.com/mock-jobs/fx-498c328f735c",
+      "salary_display": "\u20b91,700,300 - \u20b91,988,300/yr"
+    },
+    {
+      "posting_id": "jp-9df8a2232b3e",
+      "source_id": "fx-dc9228012c04",
+      "title": "Data Analyst - Remote",
+      "company": "Bridgeway Health",
+      "url": "https://example.com/mock-jobs/fx-dc9228012c04",
+      "salary_display": "\u20b91,355,200 - \u20b91,575,700/yr"
+    },
+    {
+      "posting_id": "jp-ca4ec6245ff5",
+      "source_id": "fx-f6c3ae685486",
+      "title": "Data Analyst - Remote",
+      "company": "Aperture Robotics",
+      "url": "https://example.com/mock-jobs/fx-f6c3ae685486",
+      "salary_display": "\u20b91,469,600 - \u20b91,722,300/yr"
+    },
+    {
+      "posting_id": "jp-206e5fa78968",
+      "source_id": "fx-97668190ca7f",
+      "title": "Associate Data Analyst (Hybrid)",
+      "company": "Beacon Energy",
+      "url": "https://example.com/mock-jobs/fx-97668190ca7f",
+      "salary_display": "\u20b91,634,200 - \u20b91,850,800/yr"
+    },
+    {
+      "posting_id": "jp-c69cbeaad921",
+      "source_id": "fx-b9e64a1f7b3d",
+      "title": "Data Analyst - Remote",
+      "company": "Beacon Energy",
+      "url": "https://example.com/mock-jobs/fx-b9e64a1f7b3d",
+      "salary_display": "\u20b91,740,200 - \u20b92,040,400/yr"
+    },
+    {
+      "posting_id": "jp-4bc30c45c2d7",
+      "source_id": "fx-e3da31110513",
+      "title": "Junior Data Analyst",
+      "company": "Northstar Analytics",
+      "url": "https://example.com/mock-jobs/fx-e3da31110513",
+      "salary_display": "\u20b91,586,200 - \u20b91,969,600/yr"
+    },
+    {
+      "posting_id": "jp-8cb2a519da01",
+      "source_id": "fx-b77f9c519321",
+      "title": "Senior Data Analyst",
+      "company": "Gridline Logistics",
+      "url": "https://example.com/mock-jobs/fx-b77f9c519321",
+      "salary_display": "\u20b91,160,000 - \u20b91,441,400/yr"
+    },
+    {
+      "posting_id": "jp-7be005878f4d",
+      "source_id": "fx-04933efdd14d",
+      "title": "Data Analyst",
+      "company": "Kestrel Cloud",
+      "url": "https://example.com/mock-jobs/fx-04933efdd14d",
+      "salary_display": "\u20b91,111,600 - \u20b91,340,200/yr"
+    },
+    {
+      "posting_id": "jp-ffbcd613295d",
+      "source_id": "fx-b390a0b3973f",
+      "title": "Associate Data Analyst",
+      "company": "Harborview SaaS",
+      "url": "https://example.com/mock-jobs/fx-b390a0b3973f",
+      "salary_display": "\u20b91,146,300 - \u20b91,315,300/yr"
+    }
+  ],
+  "run_notes": {
+    "clarification_questions": [],
+    "clarification_answers": {},
+    "search_attempts": 1,
+    "batches_processed": 1,
+    "parallel_mode": false,
+    "raw_postings_fetched": 105,
+    "unique_postings_analyzed": 65,
+    "data_source": "mock_fixture",
+    "llm_provider": "deterministic-fallback",
+    "assumptions": [
+      "All salaries normalized to annual INR using hourly=2080 hrs/yr, monthly=12 mo/yr, and static reference FX rates.",
+      "Each canonical skill is counted at most once per unique posting after synonym merging (e.g., Postgres -> PostgreSQL).",
+      "Confidence tags: High (>=25 postings & quality score >=0.72), Medium (>=10 postings & score >=0.45), Low otherwise."
+    ],
+    "limitations": [
+      "MOCK FIXTURE DATA: Generated deterministically for development/offline demonstration; NOT live market intelligence."
+    ],
+    "warnings": [
+      "Using deterministic local mock fixtures (not live Adzuna postings).",
+      "Filtered out 35 low-relevance posting(s)."
+    ],
+    "errors": [],
+    "generated_at": "2026-12-12T15:42:17.752392+00:00"
+  }
+}
